@@ -1,0 +1,12 @@
+tool_category:
+  critical:
+    - SearchIndexTool
+    - ExplainTool
+
+tool_filters:
+  enabled_tools:
+    - IndicesStatsTool
+  disabled_categories:
+    - critical
+  disabled_tools:
+    - MsearchTool

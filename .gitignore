@@ -1,0 +1,32 @@
+# Mac OS
+.DS_Store
+
+# PyCharm files
+.idea/
+
+# VSCode files
+.vscode/
+pyrightconfig.json
+
+# Kiro IDE
+.kiro/
+
+# Coverage output
+.coverage
+.coverage.*
+*-junit.xml
+*-codecov.xml
+
+# Environments
+.venv*
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+/__pycache__
+
+tmp
