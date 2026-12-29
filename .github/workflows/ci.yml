@@ -100,7 +100,7 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
-      - name: Configure AWS credentials (mirror substitution: no OIDC role available)
+      - name: Configure AWS credentials - mirror substitution, no OIDC role in mirror
         id: aws-creds
         run: echo "aws creds step substituted in mirror"
 
